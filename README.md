@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Sina 👋
 
-<!--
-**sina8858/sina8858** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Python & Frontend Developer | Building clean & responsive websites
 
-Here are some ideas to get you started:
+🚀 About Me
+- 🔭 I work with Python, HTML, CSS and Tailwind CSS
+- 🌱 Currently learning JavaScript
+- 💡 Passionate about coding, learning and open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Languages & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+📊 GitHub Stats
+![Sina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sina8858&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sina8858&layout=compact&theme=tokyonight&hide_border=true)
